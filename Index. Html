@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Bungo Di Fast Food</title>
+  <style>
+    body {
+      font-family: 'Arial', sans-serif;
+      background-color: #fff7f0;
+      margin: 0;
+      padding: 0;
+    }
+
+    header {
+      background-color: #ff4500;
+      color: white;
+      text-align: center;
+      padding: 20px 0;
+      box-shadow: 0 4px 6px rgba(0,0,0,0.2);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+    header img.logo {
+      width: 100px;
+      margin-bottom: 10px;
+    }
+    header h1 {
+      margin: 5px 0;
+      font-size: 32px;
+    }
+    header p {
+      margin: 3px 0;
+      font-size: 16px;
+    }
+
+    .menu-section {
+      max-width: 900px;
+      margin: 20px auto;
+      padding: 0 15px;
+    }
+
+    h2 {
+      color: #ff4500;
+      margin-bottom: 15px;
+      border-bottom: 2px solid #ff4500;
+      padding-bottom: 5px;
+      text-align: center;
+    }
+
+    .menu-items {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+      gap: 20px;
+    }
+
+    .menu-card {
+      background: #fff3e0;
+      padding: 15px;
+      border-radius: 12px;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.1);
+      text-align: center;
+      transition: transform 0.2s;
+    }
+    .menu-card:hover {
+      transform: scale(1.05);
+    }
+    .menu-card img {
+      width: 100%;
+      height: 150px;
+      object-fit: cover;
+      border-radius: 8px;
+      margin-bottom: 10px;
+    }
+    .menu-card h3 {
+      margin: 10px 0;
+      color: #ff4500;
+    }
+    .menu-card a.button {
+      display: inline-block;
+      background-color: #25D366;
+      color: white;
+      text-decoration: none;
+      padding: 10px 20px;
+      border-radius: 8px;
+      font-size: 16px;
+      transition: background 0.3s;
+    }
+    .menu-card a.button:hover {
+      background-color: #1ebe5d;
+    }
+
+    footer {
+      text-align: center;
+      margin: 40px 0;
+      font-size: 16px;
+      color: #555;
+    }
+
+    /* Sticky WhatsApp Button */
+    .whatsapp-button {
+      position: fixed;
+      bottom: 20px;
+      right: 20px;
+      background-color: #25D366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-size: 30px;
+      box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+      z-index: 1000;
+      cursor: pointer;
+      transition: transform 0.2s;
+    }
+    .whatsapp-button:hover {
+      transform: scale(1.1);
+    }
+
+    /* Responsive Adjustments */
+    @media(max-width: 600px) {
+      header h1 { font-size: 28px; }
+      header img.logo { width: 80px; }
+      .menu-card img { height: 130px; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <img class="logo" src="https://via.placeholder.com/100x100?text=Bungo+Di" alt="Bungo Di Logo">
+    <h1>Bungo Di Fast Food</h1>
+    <p>📍 Ganju Center, Biswanath Charali</p>
+    <p>📞 +91 75789 30775</p>
+  </header>
+
+  <section class="menu-section">
+    <h2>Momos</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Momo+Chicken" alt="Momo Chicken">
+        <h3>Momo Chicken</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Momo%20Chicken" target="_blank">Order Now</a>
+      </div>
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Momo+Veg" alt="Momo Veg">
+        <h3>Momo Veg</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Momo%20Veg" target="_blank">Order Now</a>
+      </div>
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Momo+Paneer" alt="Momo Paneer">
+        <h3>Momo Paneer</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Momo%20Paneer" target="_blank">Order Now</a>
+      </div>
+    </div>
+
+    <h2>Chicken Specials</h2>
+    <div class="menu-items">
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Chicken+Lollipop" alt="Chicken Lollipop">
+        <h3>Chicken Lollipop</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Chicken%20Lollipop" target="_blank">Order Now</a>
+      </div>
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Chicken+Leg" alt="Chicken Leg">
+        <h3>Chicken Leg</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Chicken%20Leg" target="_blank">Order Now</a>
+      </div>
+      <div class="menu-card">
+        <img src="https://via.placeholder.com/300x150?text=Chicken+Thigh" alt="Chicken Thigh">
+        <h3>Chicken Thigh</h3>
+        <a class="button" href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20order%20Chicken%20Thigh" target="_blank">Order Now</a>
+      </div>
+    </div>
+
+    <!-- Add other sections like Chow Mein, Maggi, Shop Items similarly -->
+
+  </section>
+
+  <footer>
+    Visit us today or call to order! 🍴
+  </footer>
+
+  <!-- Sticky WhatsApp Button -->
+  <a href="https://wa.me/917578930775?text=Hi%20Bungo%20Di,%20I%20want%20to%20place%20an%20order" target="_blank" class="whatsapp-button">
+    💬
+  </a>
+
+</body>
+</html>
